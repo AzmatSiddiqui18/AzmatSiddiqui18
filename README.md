@@ -61,7 +61,7 @@ Role-based university examination portal for **students, faculty and administrat
 
 Content-based movie recommendations using **TF-IDF**, cosine similarity and an offline Python pipeline, served through Next.js.
 
-![CineMatch screenshot](https://raw.githubusercontent.com/AzmatSiddiqui18/CineMatch/main/screenshots/homepage.png)
+
 
 </td>
 </tr>
@@ -72,7 +72,6 @@ Content-based movie recommendations using **TF-IDF**, cosine similarity and an o
 
 Flask churn-risk application using a scikit-learn Logistic Regression pipeline. Saved evaluation: **ROC-AUC 0.8425**, **recall 0.7861**.
 
-![ChurnGaurd screenshot](https://raw.githubusercontent.com/AzmatSiddiqui18/ChurnGaurd/main/static/screenshots/prediction.png)
 
 </td>
 <td width="50%" valign="top">
@@ -125,10 +124,6 @@ Flask, DeepFace/ArcFace, anti-spoofing heuristics and incident monitoring.
 - [SysPulse](https://github.com/AnujaShelke18/SysPulse) — collaborative Linux telemetry and failure-prediction project.
 
 ## Technology
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,typescript,javascript,react,nextjs,flask,fastapi,django,tailwind,postgres,supabase,mysql,git,github,linux,docker" alt="Python, TypeScript, JavaScript, React, Next.js, Flask, FastAPI, Django, Tailwind, PostgreSQL, Supabase, MySQL, Git, GitHub, Linux and Docker" />
-</p>
 
 | Area | Tools |
 |---|---|
