@@ -1,168 +1,127 @@
 <div align="center">
 
-# Azmat Ali Siddiqui
+# AZMAT ALI SIDDIQUI
 
-### Software Developer | Python • Backend Systems • AI/ML • Automation
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=760&lines=Full-Stack+Engineer;Applied+AI%2FML+Developer;Python+%26+Backend+Engineer;Computer+Vision+%26+Automation+Builder" alt="Animated role titles: Full-Stack Engineer, Applied AI/ML Developer, Python and Backend Engineer, Computer Vision and Automation Builder" />
 
-I build practical software systems, backend applications, and AI-powered tools — from machine-learning pipelines to web applications and automation-focused solutions.
+**I build web products, backend systems, applied machine-learning applications and computer-vision tools.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-AzmatSiddiqui18-181717?style=for-the-badge&logo=github)](https://github.com/AzmatSiddiqui18)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/azmatsiddiqui18/)
-[![Email](https://img.shields.io/badge/Contact-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@example.com)
+[GitHub](https://github.com/AzmatSiddiqui18) · [LinkedIn](https://www.linkedin.com/in/azmatsiddiqui18/) · [Email](mailto:YOUR_EMAIL@example.com)
 
 </div>
 
 ---
 
-## About
+## Engineering roles
 
-I'm a software developer interested in building useful, reliable applications that solve concrete problems. My work spans backend development, Python automation, machine learning, computer vision, database-backed applications, and modern web interfaces.
+| Role | What I can build | Evidence in my work |
+|---|---|---|
+| **Full-Stack Engineer** | Responsive web apps, dashboards, authentication flows, database-backed products | HostelKart, CineMatch, DSA ERP Core, OrderQuest |
+| **Python Backend Engineer** | REST APIs, Flask services, data processing, model-serving endpoints | ChurnGaurd, SysPulse collaboration, Biometric Authentication |
+| **Applied AI / ML Engineer** | Classification, recommendation systems, feature engineering, model evaluation | ChurnGaurd, CineMatch, SysPulse |
+| **Computer Vision Engineer** | Face recognition, biometric workflows, edge-device integrations | Biometric Authentication, Raspberry Pi 5 Access Control |
+| **Automation & Integration Developer** | Python automation, API integrations, serverless functions, data workflows | OrderQuest Edge Function, Supabase-backed projects |
+| **AI Assistant / Chatbot Integrator** | Scoped conversational interfaces, LLM API integration, structured-output workflows and retrieval prototypes | IP-SAKTI interface prototype and AI integration architecture |
 
-I enjoy working across the stack: understanding a problem, designing the system, implementing the core logic, integrating services, and turning it into something people can actually use.
+*The last category represents work I am open to taking on; it is not a claim that every listed capability is already shipped as a production service.*
 
-**Current areas of focus**
-- Backend development and REST API design
-- Python automation and workflow development
-- Applied AI/ML and model integration
-- Computer vision and biometric systems
-- Database-driven web applications
+## Selected engineering work
 
-## Featured Projects
+### Applied AI / Machine Learning
 
-### 1. SysPulse — System Failure Prediction Engine
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Machine Learning · MLOps · Python · FastAPI · Linux**
+**[SysPulse — System Failure Prediction](https://github.com/AnujaShelke18/SysPulse)**
 
-An end-to-end system that monitors Linux machine metrics and predicts infrastructure degradation or failure before it occurs.
+Collaborative project. Linux telemetry pipeline using 12 raw metrics, five-second sampling, 46 engineered features, Random Forest classification and a FastAPI/WebSocket serving layer. Project evaluation reports 2–6 minute early warnings and 98% accuracy on its documented test set.
 
-- Collects 12 system metrics at five-second intervals.
-- Engineers 46 time-series features from collected metrics.
-- Uses a Random Forest classifier to classify system state as `NORMAL`, `DEGRADED`, or `CRITICAL`.
-- Includes a live dashboard and FastAPI-based serving layer.
-- Project documentation reports 2–6 minute early-warning predictions and 98% model accuracy on its documented test set.
+</td>
+<td width="50%" valign="top">
 
-**Repository:** [AnujaShelke18/SysPulse](https://github.com/AnujaShelke18/SysPulse)
+**[CineMatch](https://github.com/AzmatSiddiqui18/CineMatch)**
 
-> This repository is hosted under a collaborator's GitHub account. Please describe your contribution accurately when discussing this project.
+Content-based movie recommendations using Python, TF-IDF and cosine similarity. Offline training produces a precomputed top-10 recommendation artifact consumed by a Next.js application.
 
----
+![CineMatch home screen](https://raw.githubusercontent.com/AzmatSiddiqui18/CineMatch/main/screenshots/homepage.png)
 
-### 2. Face Recognition-Based Access Control — Raspberry Pi 5
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**Python · Computer Vision · Raspberry Pi · OpenCV · Linux**
+**[ChurnGaurd](https://github.com/AzmatSiddiqui18/ChurnGaurd)**
 
-An offline facial-recognition access-control system built around Raspberry Pi 5 hardware.
+Flask application serving a scikit-learn Logistic Regression pipeline trained on the IBM Telco churn dataset. Reports ROC-AUC 0.8425 and recall 0.7861 on the committed evaluation.
 
-- Recognizes enrolled users using a trained face-recognition pipeline.
-- Uses camera input, GPIO LEDs, and an I2C OLED display for feedback.
-- Supports user enrollment and model retraining.
-- Uses `systemd` services to launch the application automatically on boot.
+![ChurnGaurd prediction screen](https://raw.githubusercontent.com/AzmatSiddiqui18/ChurnGaurd/main/static/screenshots/prediction.png)
 
-**Repository:** [Face-Recognition-using-Raspberry-Pi-5](https://github.com/AzmatSiddiqui18/Face-Recognition-using-Raspberry-Pi-5)
+</td>
+<td width="50%" valign="top">
 
----
+**[AI Skill Gap Analyzer](https://github.com/AzmatSiddiqui18/AI-Skill-Gap-Analyzer)**
 
-### 3. Face Recognition & Biometric Authentication System
+React and TypeScript interface that sends a user's current skills and target role to a Supabase Edge Function and renders missing skills, priority levels, estimated learning time and a phased roadmap.
 
-**Python · DeepFace · ArcFace · Anti-Spoofing · Security**
+</td>
+</tr>
+</table>
 
-A web-enabled biometric authentication system combining face enrollment, authentication, anti-spoofing checks, and incident monitoring.
+### Full-stack products & systems
 
-- Face recognition using DeepFace with the ArcFace model.
-- Anti-spoofing checks and configurable detection thresholds.
-- Low-quality camera mode.
-- Admin dashboard, security logging, and incident tracking.
-- Email alert configuration for security events.
-
-**Repository:** [Biometric-Authentication-System](https://github.com/AzmatSiddiqui18/Biometric-Authentication-System)
-
----
-
-### 4. CineMatch — Content-Based Movie Recommendation System
-
-**Python · Machine Learning · TF-IDF · Cosine Similarity · Next.js · Supabase**
-
-A movie-discovery application powered by a content-based recommendation pipeline.
-
-- Uses movie metadata such as genres, cast, keywords, and directors.
-- Generates recommendations using TF-IDF and cosine similarity.
-- Precomputes recommendation results to avoid running model inference for every production lookup.
-- Provides movie search, detail pages, and similarity-based recommendations.
-- Includes a model-analysis view and a modern web interface.
-
-**Live demo:** [cine-match-olive.vercel.app](https://cine-match-olive.vercel.app/)  
-**Repository:** [CineMatch](https://github.com/AzmatSiddiqui18/CineMatch)
-
----
-
-### 5. ChurnGuard — Customer Churn Prediction & Risk Analysis
-
-**Python · Flask · Scikit-learn · Logistic Regression · Data Processing**
-
-A machine-learning web application that estimates customer churn probability using the IBM Telco Customer Churn dataset.
-
-- Processes customer, service, and billing information.
-- Uses a scikit-learn preprocessing and Logistic Regression pipeline.
-- Returns churn probability, a risk category, and a prediction.
-- Exposes a Flask prediction endpoint and a browser-based dashboard.
-- Documents model evaluation metrics and the training workflow.
-
-**Live demo:** [churn-gaurd-psi.vercel.app](https://churn-gaurd-psi.vercel.app/)  
-**Repository:** [ChurnGaurd](https://github.com/AzmatSiddiqui18/ChurnGaurd)
-
----
-
-### 6. AI Skill Gap Analyzer
-
-**TypeScript · Web Application · AI-Assisted Analysis**
-
-A web application project focused on helping users examine skill gaps and understand areas for improvement.
-
-- Built as a modern TypeScript-based web application.
-- Uses a component-based frontend structure.
-- Repository includes application source, public assets, and Supabase-related project configuration.
-
-**Repository:** [AI-Skill-Gap-Analyzer](https://github.com/AzmatSiddiqui18/AI-Skill-Gap-Analyzer)
-
----
-
-## Technical Skills
-
-| Area | Technologies |
+| Project | Engineering focus |
 |---|---|
-| Programming | Python, JavaScript, TypeScript, SQL |
-| Backend | Django, FastAPI, Flask, REST APIs |
-| Machine Learning | Scikit-learn, Pandas, NumPy, TF-IDF, model evaluation |
-| Computer Vision | OpenCV, DeepFace, ArcFace |
-| Databases | PostgreSQL, MySQL, SQLite, Supabase |
-| Frontend | HTML, CSS, JavaScript, TypeScript, React/Next.js |
-| Tools & Platforms | Git, GitHub, Linux, Raspberry Pi, Google Colab |
+| [HostelKart / Student Shelf Suite](https://github.com/AzmatSiddiqui18/student-shelf-suite) | Campus commerce platform with catalog/search, checkout flow, group orders, Supabase Realtime, role-based vendor dashboard, order history and feedback. |
+| [OrderQuest](https://github.com/AzmatSiddiqui18/order-quest-forge) | React storefront prototype with cart state, product filtering, mock authentication and a Deno Edge Function demonstrating hash-table and AVL-tree order indexing. |
+| [DSA ERP Core](https://github.com/AzmatSiddiqui18/dsa-erp-core) | Enterprise-style dashboard with inventory, HR hierarchy, finance ledger, Supabase authentication and algorithm execution telemetry. |
+| [IP-SAKTI Sahayak — private demo](https://github.com/AzmatSiddiqui18/ip-shakti-shayak-demo) | Bilingual Hindi/English Ayurveda-IP assessment interface with risk indicators, evidence cards, citation detail drawer and downloadable dossier. Current branch is a mock-data prototype. |
 
-*Technologies listed reflect tools used across projects and development work; individual project stacks vary.*
+### Computer vision & edge systems
 
-## What I Can Help Build
+| Project | Engineering focus |
+|---|---|
+| [Biometric Authentication System](https://github.com/AzmatSiddiqui18/Biometric-Authentication-System) | Flask + DeepFace/ArcFace face authentication, anti-spoofing checks, low-quality camera mode, incident monitoring and email alerts. |
+| [Raspberry Pi 5 Face Recognition Access Control](https://github.com/AzmatSiddiqui18/Face-Recognition-using-Raspberry-Pi-5) | Offline face recognition with Raspberry Pi 5, camera input, GPIO status LEDs, I²C OLED feedback and systemd startup. |
 
-I’m available for freelance and project-based work involving:
+### Foundations
 
-- Python scripts and task automation
-- Backend development and API integrations
-- Database design, SQL queries, and database-backed applications
-- AI/ML feature integration and practical prototypes
-- Bug fixing, debugging, and existing application improvements
-- Small business workflow and data-management tools
+[Quizes](https://github.com/AzmatSiddiqui18/Quizes) — small HTML exercises covering form inputs and native audio/video elements.
 
-For project enquiries, contact me with a short description of the problem, expected outcome, and timeline.
+---
+
+## Technical toolkit
+
+| Domain | Technologies used across projects |
+|---|---|
+| Languages | Python, TypeScript, JavaScript, SQL, HTML, CSS |
+| Frontend | React, Next.js, Vite, Tailwind CSS, shadcn/ui |
+| Backend & APIs | Flask, FastAPI, Supabase Edge Functions, REST |
+| Data & ML | scikit-learn, Pandas, NumPy, TF-IDF, cosine similarity, Logistic Regression, Random Forest |
+| Computer Vision | OpenCV, DeepFace, ArcFace, face_recognition |
+| Databases & BaaS | PostgreSQL, Supabase, SQLite, MySQL |
+| Runtime & tooling | Linux, Git, GitHub, Raspberry Pi, Google Colab |
+
+## Work I take on
+
+- Full-stack web application development
+- Python backend services and REST API integration
+- AI/ML feature implementation and model-backed applications
+- Computer-vision prototypes and biometric workflows
+- Business process automation and data workflows
+- AI assistant / chatbot integrations with clearly scoped APIs and data sources
+- Debugging, feature work and improvements to existing applications
+
+I prefer clearly scoped work with a defined deliverable, acceptance criteria and handover notes.
 
 ## Contact
 
-- **GitHub:** [github.com/AzmatSiddiqui18](https://github.com/AzmatSiddiqui18)
-- **LinkedIn:** [linkedin.com/in/azmatsiddiqui18](https://www.linkedin.com/in/azmatsiddiqui18/)
+- **GitHub:** [AzmatSiddiqui18](https://github.com/AzmatSiddiqui18)
+- **LinkedIn:** [azmatsiddiqui18](https://www.linkedin.com/in/azmatsiddiqui18/)
 - **Email:** YOUR_EMAIL@example.com
-
----
 
 <div align="center">
 
-*Building practical software, one problem at a time.*
+*Selected work, implementation details and source code are linked above.*
 
 </div>
