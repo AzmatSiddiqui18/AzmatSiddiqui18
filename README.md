@@ -6,7 +6,7 @@
 
 **I build web products, backend systems, applied machine-learning applications and computer-vision tools.**
 
-[GitHub](https://github.com/AzmatSiddiqui18) · [LinkedIn](https://www.linkedin.com/in/azmatsiddiqui18/) · [Email](mailto:YOUR_EMAIL@example.com)
+[GitHub](https://github.com/AzmatSiddiqui18) · [LinkedIn](https://www.linkedin.com/in/azmatsiddiqui18/)
 
 </div>
 
@@ -75,7 +75,7 @@ React and TypeScript interface that sends a user's current skills and target rol
 | [HostelKart / Student Shelf Suite](https://github.com/AzmatSiddiqui18/student-shelf-suite) | Campus commerce platform with catalog/search, checkout flow, group orders, Supabase Realtime, role-based vendor dashboard, order history and feedback. |
 | [OrderQuest](https://github.com/AzmatSiddiqui18/order-quest-forge) | React storefront prototype with cart state, product filtering, mock authentication and a Deno Edge Function demonstrating hash-table and AVL-tree order indexing. |
 | [DSA ERP Core](https://github.com/AzmatSiddiqui18/dsa-erp-core) | Enterprise-style dashboard with inventory, HR hierarchy, finance ledger, Supabase authentication and algorithm execution telemetry. |
-| [IP-SAKTI Sahayak — private demo](https://github.com/AzmatSiddiqui18/ip-shakti-shayak-demo) | Bilingual Hindi/English Ayurveda-IP assessment interface with risk indicators, evidence cards, citation detail drawer and downloadable dossier. Current branch is a mock-data prototype. |
+| **IP-SAKTI Sahayak** *(private demo)* | Bilingual Hindi/English Ayurveda-IP assessment interface with risk indicators, evidence cards, citation detail drawer and downloadable dossier. Current branch is a mock-data prototype. |
 
 ### Computer vision & edge systems
 
@@ -118,7 +118,6 @@ I prefer clearly scoped work with a defined deliverable, acceptance criteria and
 
 - **GitHub:** [AzmatSiddiqui18](https://github.com/AzmatSiddiqui18)
 - **LinkedIn:** [azmatsiddiqui18](https://www.linkedin.com/in/azmatsiddiqui18/)
-- **Email:** YOUR_EMAIL@example.com
 
 <div align="center">
 
