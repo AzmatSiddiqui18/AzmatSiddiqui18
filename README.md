@@ -4,12 +4,14 @@
 
 </div>
 
+> Vercel production aliases are configured with team SSO protection; external visitors may need access unless the project is made public or attached to an unprotected custom domain.
+
 <div align="center">
 
 [![University Examination Portal](https://img.shields.io/badge/University_Examination_Portal-Live-2563eb?style=for-the-badge&logo=vercel)](https://university-examination-portal-q12f-5k06e302w-surbhi-7dbd.vercel.app)
-[![CineMatch](https://img.shields.io/badge/CineMatch-Live-7c3aed?style=for-the-badge&logo=vercel)](https://cine-match-olive.vercel.app)
-[![ChurnGaurd](https://img.shields.io/badge/ChurnGaurd-Live-0f766e?style=for-the-badge&logo=vercel)](https://churn-gaurd-psi.vercel.app)
-[![IP--SAKTI](https://img.shields.io/badge/IP--SAKTI-Live-b45309?style=for-the-badge&logo=vercel)](https://ip-shakti-sahayak-demo.vercel.app)
+[![CineMatch](https://img.shields.io/badge/CineMatch-Production-7c3aed?style=for-the-badge&logo=vercel)](https://cine-match-olive.vercel.app)
+[![ChurnGaurd](https://img.shields.io/badge/ChurnGaurd-Production-0f766e?style=for-the-badge&logo=vercel)](https://churn-gaurd-psi.vercel.app)
+[![IP--SAKTI](https://img.shields.io/badge/IP--SAKTI-Production-b45309?style=for-the-badge&logo=vercel)](https://ip-shakti-sahayak-demo.vercel.app)
 
 </div>
 
