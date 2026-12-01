@@ -8,10 +8,6 @@
 
 <div align="center">
 
-[![University Examination Portal](https://img.shields.io/badge/University_Examination_Portal-Live-2563eb?style=for-the-badge&logo=vercel)](https://university-examination-portal-q12f-5k06e302w-surbhi-7dbd.vercel.app)
-[![CineMatch](https://img.shields.io/badge/CineMatch-Production-7c3aed?style=for-the-badge&logo=vercel)](https://cine-match-olive.vercel.app)
-[![ChurnGaurd](https://img.shields.io/badge/ChurnGaurd-Production-0f766e?style=for-the-badge&logo=vercel)](https://churn-gaurd-psi.vercel.app)
-[![IP--SAKTI](https://img.shields.io/badge/IP--SAKTI-Production-b45309?style=for-the-badge&logo=vercel)](https://ip-shakti-sahayak-demo.vercel.app)
 
 </div>
 
@@ -23,8 +19,18 @@
 
 **Software engineering · Full-stack products · Applied AI/ML · Python systems**
 
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,typescript,javascript,react,nextjs,flask,fastapi,django,tailwind,postgres,supabase,mysql,git,github,linux,docker" alt="Python, TypeScript, JavaScript, React, Next.js, Flask, FastAPI, Django, Tailwind, PostgreSQL, Supabase, MySQL, Git, GitHub, Linux and Docker" />
+</p>
+
 [![GitHub](https://img.shields.io/badge/GitHub-AzmatSiddiqui18-181717?logo=github)](https://github.com/AzmatSiddiqui18)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin)](https://www.linkedin.com/in/azmatsiddiqui18/)
+
+[![University Examination Portal](https://img.shields.io/badge/University_Examination_Portal-Live-2563eb?style=for-the-badge&logo=vercel)](https://university-examination-portal-q12f-5k06e302w-surbhi-7dbd.vercel.app)
+[![CineMatch](https://img.shields.io/badge/CineMatch-Production-7c3aed?style=for-the-badge&logo=vercel)](https://cine-match-olive.vercel.app)
+[![ChurnGaurd](https://img.shields.io/badge/ChurnGaurd-Production-0f766e?style=for-the-badge&logo=vercel)](https://churn-gaurd-psi.vercel.app)
+[![IP--SAKTI](https://img.shields.io/badge/IP--SAKTI-Production-b45309?style=for-the-badge&logo=vercel)](https://ip-shakti-sahayak-demo.vercel.app)
+
 
 </div>
 
