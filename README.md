@@ -2,125 +2,133 @@
 
 # AZMAT ALI SIDDIQUI
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=760&lines=Full-Stack+Engineer;Applied+AI%2FML+Developer;Python+%26+Backend+Engineer;Computer+Vision+%26+Automation+Builder" alt="Animated role titles: Full-Stack Engineer, Applied AI/ML Developer, Python and Backend Engineer, Computer Vision and Automation Builder" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=760&lines=Full-Stack+Engineer;Python+Backend+Developer;Applied+AI%2FML+Builder;Computer+Vision+%26+Automation" alt="Animated engineering roles" />
 
-**I build web products, backend systems, applied machine-learning applications and computer-vision tools.**
+**Software engineering · Full-stack products · Applied AI/ML · Python systems**
 
-[GitHub](https://github.com/AzmatSiddiqui18) · [LinkedIn](https://www.linkedin.com/in/azmatsiddiqui18/)
+[![GitHub](https://img.shields.io/badge/GitHub-AzmatSiddiqui18-181717?logo=github)](https://github.com/AzmatSiddiqui18)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin)](https://www.linkedin.com/in/azmatsiddiqui18/)
 
 </div>
 
 ---
 
-## Engineering roles
+## What I build
 
-| Role | What I can build | Evidence in my work |
-|---|---|---|
-| **Full-Stack Engineer** | Responsive web apps, dashboards, authentication flows, database-backed products | HostelKart, CineMatch, DSA ERP Core, OrderQuest |
-| **Python Backend Engineer** | REST APIs, Flask services, data processing, model-serving endpoints | ChurnGaurd, SysPulse collaboration, Biometric Authentication |
-| **Applied AI / ML Engineer** | Classification, recommendation systems, feature engineering, model evaluation | ChurnGaurd, CineMatch, SysPulse |
-| **Computer Vision Engineer** | Face recognition, biometric workflows, edge-device integrations | Biometric Authentication, Raspberry Pi 5 Access Control |
-| **Automation & Integration Developer** | Python automation, API integrations, serverless functions, data workflows | OrderQuest Edge Function, Supabase-backed projects |
-| **AI Assistant / Chatbot Integrator** | Scoped conversational interfaces, LLM API integration, structured-output workflows and retrieval prototypes | IP-SAKTI interface prototype and AI integration architecture |
+| Focus | Work |
+|---|---|
+| Full-stack development | React/Next.js interfaces, dashboards, database-backed workflows |
+| Python backend | Flask/FastAPI services, REST APIs, data processing |
+| Applied AI/ML | Classification, recommendation pipelines, feature engineering |
+| Computer vision | Face recognition, biometric workflows, edge-device integration |
+| Automation & integrations | API workflows, Supabase Edge Functions, tooling |
 
-*The last category represents work I am open to taking on; it is not a claim that every listed capability is already shipped as a production service.*
-
-## Selected engineering work
-
-### Applied AI / Machine Learning
+## Featured projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**[SysPulse — System Failure Prediction](https://github.com/AnujaShelke18/SysPulse)**
+### [University Examination Portal](https://university-examination-portal-q12f-5k06e302w-surbhi-7dbd.vercel.app/)
 
-Collaborative project. Linux telemetry pipeline using 12 raw metrics, five-second sampling, 46 engineered features, Random Forest classification and a FastAPI/WebSocket serving layer. Project evaluation reports 2–6 minute early warnings and 98% accuracy on its documented test set.
+Role-based university examination portal for **students, faculty and administrators**.
+
+**Stack:** React frontend · Django/Python backend · PostgreSQL/Supabase architecture
+
+[Live application ↗](https://university-examination-portal-q12f-5k06e302w-surbhi-7dbd.vercel.app/)
 
 </td>
 <td width="50%" valign="top">
 
-**[CineMatch](https://github.com/AzmatSiddiqui18/CineMatch)**
+### [CineMatch](https://github.com/AzmatSiddiqui18/CineMatch)
 
-Content-based movie recommendations using Python, TF-IDF and cosine similarity. Offline training produces a precomputed top-10 recommendation artifact consumed by a Next.js application.
+Content-based movie recommendations using **TF-IDF**, cosine similarity and an offline Python pipeline, served through Next.js.
 
-![CineMatch home screen](https://raw.githubusercontent.com/AzmatSiddiqui18/CineMatch/main/screenshots/homepage.png)
+![CineMatch screenshot](https://raw.githubusercontent.com/AzmatSiddiqui18/CineMatch/main/screenshots/homepage.png)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**[ChurnGaurd](https://github.com/AzmatSiddiqui18/ChurnGaurd)**
+### [ChurnGaurd](https://github.com/AzmatSiddiqui18/ChurnGaurd)
 
-Flask application serving a scikit-learn Logistic Regression pipeline trained on the IBM Telco churn dataset. Reports ROC-AUC 0.8425 and recall 0.7861 on the committed evaluation.
+Flask churn-risk application using a scikit-learn Logistic Regression pipeline. Saved evaluation: **ROC-AUC 0.8425**, **recall 0.7861**.
 
-![ChurnGaurd prediction screen](https://raw.githubusercontent.com/AzmatSiddiqui18/ChurnGaurd/main/static/screenshots/prediction.png)
+![ChurnGaurd screenshot](https://raw.githubusercontent.com/AzmatSiddiqui18/ChurnGaurd/main/static/screenshots/prediction.png)
 
 </td>
 <td width="50%" valign="top">
 
-**[AI Skill Gap Analyzer](https://github.com/AzmatSiddiqui18/AI-Skill-Gap-Analyzer)**
+### [HostelKart · Student Shelf Suite](https://github.com/AzmatSiddiqui18/student-shelf-suite)
 
-React and TypeScript interface that sends a user's current skills and target role to a Supabase Edge Function and renders missing skills, priority levels, estimated learning time and a phased roadmap.
+Campus-commerce application with group ordering, Supabase Realtime, student checkout and vendor workflows.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [AI Skill Gap Analyzer](https://github.com/AzmatSiddiqui18/AI-Skill-Gap-Analyzer)
+
+React/TypeScript application that turns a target role into skill gaps, priorities and a phased learning roadmap through a Supabase Edge Function.
+
+</td>
+<td width="50%" valign="top">
+
+### [DSA ERP Core](https://github.com/AzmatSiddiqui18/dsa-erp-core)
+
+ERP-style inventory, HR and finance workflows. Includes a Fenwick Tree implementation for cumulative transaction queries.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [OrderQuest](https://github.com/AzmatSiddiqui18/order-quest-forge)
+
+Storefront prototype demonstrating hash-table order lookup and AVL-tree indexing in a Supabase Edge Function.
+
+</td>
+<td width="50%" valign="top">
+
+### [Biometric Authentication](https://github.com/AzmatSiddiqui18/Biometric-Authentication-System)
+
+Flask, DeepFace/ArcFace, anti-spoofing heuristics and incident monitoring.
 
 </td>
 </tr>
 </table>
 
-### Full-stack products & systems
+## More engineering work
 
-| Project | Engineering focus |
-|---|---|
-| [HostelKart / Student Shelf Suite](https://github.com/AzmatSiddiqui18/student-shelf-suite) | Campus commerce platform with catalog/search, checkout flow, group orders, Supabase Realtime, role-based vendor dashboard, order history and feedback. |
-| [OrderQuest](https://github.com/AzmatSiddiqui18/order-quest-forge) | React storefront prototype with cart state, product filtering, mock authentication and a Deno Edge Function demonstrating hash-table and AVL-tree order indexing. |
-| [DSA ERP Core](https://github.com/AzmatSiddiqui18/dsa-erp-core) | Enterprise-style dashboard with inventory, HR hierarchy, finance ledger, Supabase authentication and algorithm execution telemetry. |
-| **IP-SAKTI Sahayak** *(private demo)* | Bilingual Hindi/English Ayurveda-IP assessment interface with risk indicators, evidence cards, citation detail drawer and downloadable dossier. Current branch is a mock-data prototype. |
+- [Raspberry Pi 5 Face Recognition](https://github.com/AzmatSiddiqui18/Face-Recognition-using-Raspberry-Pi-5) — offline edge recognition, GPIO LEDs, OLED and systemd.
+- [IP-SAKTI Sahayak](https://github.com/AzmatSiddiqui18/ip-shakti-shayak-demo) — bilingual Ayurveda IP assessment interface prototype; current branch uses mock data.
+- [Quizes](https://github.com/AzmatSiddiqui18/Quizes) — HTML form, semantic markup and native media exercises.
+- [SysPulse](https://github.com/AnujaShelke18/SysPulse) — collaborative Linux telemetry and failure-prediction project.
 
-### Computer vision & edge systems
+## Technology
 
-| Project | Engineering focus |
-|---|---|
-| [Biometric Authentication System](https://github.com/AzmatSiddiqui18/Biometric-Authentication-System) | Flask + DeepFace/ArcFace face authentication, anti-spoofing checks, low-quality camera mode, incident monitoring and email alerts. |
-| [Raspberry Pi 5 Face Recognition Access Control](https://github.com/AzmatSiddiqui18/Face-Recognition-using-Raspberry-Pi-5) | Offline face recognition with Raspberry Pi 5, camera input, GPIO status LEDs, I²C OLED feedback and systemd startup. |
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,typescript,javascript,react,nextjs,flask,fastapi,django,tailwind,postgres,supabase,mysql,git,github,linux,docker" alt="Python, TypeScript, JavaScript, React, Next.js, Flask, FastAPI, Django, Tailwind, PostgreSQL, Supabase, MySQL, Git, GitHub, Linux and Docker" />
+</p>
 
-### Foundations
-
-[Quizes](https://github.com/AzmatSiddiqui18/Quizes) — small HTML exercises covering form inputs and native audio/video elements.
-
----
-
-## Technical toolkit
-
-| Domain | Technologies used across projects |
+| Area | Tools |
 |---|---|
 | Languages | Python, TypeScript, JavaScript, SQL, HTML, CSS |
-| Frontend | React, Next.js, Vite, Tailwind CSS, shadcn/ui |
-| Backend & APIs | Flask, FastAPI, Supabase Edge Functions, REST |
-| Data & ML | scikit-learn, Pandas, NumPy, TF-IDF, cosine similarity, Logistic Regression, Random Forest |
-| Computer Vision | OpenCV, DeepFace, ArcFace, face_recognition |
-| Databases & BaaS | PostgreSQL, Supabase, SQLite, MySQL |
-| Runtime & tooling | Linux, Git, GitHub, Raspberry Pi, Google Colab |
-
-## Work I take on
-
-- Full-stack web application development
-- Python backend services and REST API integration
-- AI/ML feature implementation and model-backed applications
-- Computer-vision prototypes and biometric workflows
-- Business process automation and data workflows
-- AI assistant / chatbot integrations with clearly scoped APIs and data sources
-- Debugging, feature work and improvements to existing applications
-
-I prefer clearly scoped work with a defined deliverable, acceptance criteria and handover notes.
+| Frontend | React, Next.js, Vite, Tailwind CSS |
+| Backend | Flask, FastAPI, Django, REST APIs |
+| Data & ML | scikit-learn, Pandas, NumPy, TF-IDF |
+| Vision | OpenCV, DeepFace, ArcFace, face_recognition |
+| Data stores | PostgreSQL, Supabase, MySQL, SQLite |
+| Tools | Git, GitHub, Linux, Google Colab, Raspberry Pi |
 
 ## Contact
 
-- **GitHub:** [AzmatSiddiqui18](https://github.com/AzmatSiddiqui18)
-- **LinkedIn:** [azmatsiddiqui18](https://www.linkedin.com/in/azmatsiddiqui18/)
+[GitHub](https://github.com/AzmatSiddiqui18) · [LinkedIn](https://www.linkedin.com/in/azmatsiddiqui18/)
 
 <div align="center">
 
-*Selected work, implementation details and source code are linked above.*
+*Selected projects link to source repositories or live demos. Project scope and implementation notes are documented in each repository.*
 
 </div>
